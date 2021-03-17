@@ -79,9 +79,9 @@
 
 **"Going deeper with convolutions"**
 	
-![inception_naive](../../images/GoogleNet/inception_module_naive.png)
+![inception_naive](images/GoogleNet/inception_module_naive.png)
 
-![inception_module](../../images/GoogleNet/Inception_module.png)
+![inception_module](images/GoogleNet/Inception_module.png)
 
 1. **1×1 convolution** is used as a dimension reduction module to reduce the computation. By reducing the computation bottleneck, depth and width can be increased
 2. When image’s coming in, **different sizes of convolutions** as well as max pooling are tried. Then different kinds of features are extracted.
