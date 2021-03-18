@@ -1,4 +1,3 @@
-![mlpconv](images/BatchNorm/algorithm.png)
 [[images/BatchNorm/algorithm.png]]
 # Image Classification
 ## Content
