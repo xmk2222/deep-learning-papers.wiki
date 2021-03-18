@@ -2,7 +2,7 @@
 
 ## Content
 
-[[Image Classification|Image Classification]](papers/image_classification/README.md)
+[[Image Classification|Image Classification]]
 
 [Models](papers/modules/README.md)
 
