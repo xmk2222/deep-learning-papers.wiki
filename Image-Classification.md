@@ -10,7 +10,7 @@
 
 ### 2015
 - [x] [GoogleNet](#googlenet)
-- [x] [ResNet](#resnet)
+- [x] [[/image_classification/ResNet.md|ResNet]]
 - [x] [Inception-v3](#inception-v3)
 
 ###  2016
